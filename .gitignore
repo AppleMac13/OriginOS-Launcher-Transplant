@@ -1,0 +1,5 @@
+build/
+unknown/
+original/META-INF/
+*.apk
+*.idsig
